@@ -1,0 +1,145 @@
+# Hexo 全局配置文件 _config.yml
+# 官方文档：https://hexo.io/docs/configuration.html
+# 项目地址：https://github.com/hexojs/hexo/
+
+# ===================== 站点基础信息 =====================
+# 网站标题
+title: 金WEN
+# 网站副标题
+subtitle: '智研前沿，勤学互享，创新共创'
+# 网站描述，用于SEO搜索引擎展示
+description: '立足前沿智能，深耕技术创新；勤学互通分享，聚力携手共创'
+# 网站关键词，多个用换行填写，优化收录
+keywords:
+  - 全栈开发
+  - Java后端
+  - Vue前端
+  - Docker运维
+  - AI大模型
+  - LLM应用开发
+  - 项目实战经验
+  - 编程踩坑记录
+# 博主名称
+author: 金WEN
+# 网站语言，简体中文填写 zh-CN
+language: zh-CN
+# 时区，中国大陆统一 Asia/Shanghai
+timezone: 'Asia/Shanghai'
+
+# ===================== 网址与永久链接设置 =====================
+# 你的博客正式访问域名
+url: 'https://As-vin.github.io'
+# 文章永久链接格式
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+# 精简URL，去除多余后缀
+pretty_urls:
+  trailing_index: false   # 移除路径末尾的 index.html
+  trailing_html: false    # 移除路径末尾的 .html 后缀
+
+# ===================== 目录配置 =====================
+# 文章源文件目录
+source_dir: source
+# 打包后静态文件输出目录
+public_dir: public
+# 标签页访问目录
+tag_dir: tags
+# 归档页访问目录
+archive_dir: archives
+# 分类页访问目录
+category_dir: categories
+# 代码下载存放目录
+code_dir: downloads/code
+# 国际化多语言目录
+i18n_dir: :lang
+# 跳过渲染的文件，直接原样复制到public
+skip_render:
+  - README.md
+  - CNAME
+
+# ===================== 文章写作配置 =====================
+# 新建文章的文件名格式
+new_post_name: :title.md
+# 默认文章布局模板
+default_layout: post
+# 自动把标题转为首字母大写，关闭
+titlecase: false
+# 外链配置
+external_link:
+  enable: true      # 外链在新标签页打开
+  field: site       # 全站生效
+  exclude: ''
+# 文件名大小写 0=保持原样
+filename_case: 0
+# 是否渲染草稿文章
+render_drafts: false
+# 开启文章资源文件夹，方便存放图片
+post_asset_folder: true
+# 是否使用相对路径，建议关闭
+relative_link: false
+# 是否显示未来时间的文章
+future: true
+
+# 代码高亮方案，选用prismjs，适配Butterfly等现代主题
+syntax_highlighter: prismjs
+# highlight配置（已弃用，关闭）
+highlight:
+  enable: false
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+# prism代码高亮配置
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# ===================== 首页分页设置 =====================
+index_generator:
+  path: ''                # 首页根路径
+  per_page: 12            # 首页每页展示文章数量
+  order_by: -date         # 按发布日期倒序排列
+
+# ===================== 分类与标签 =====================
+# 未分类文章的默认分类名
+default_category: 技术随笔
+# 分类别名映射
+category_map:
+# 标签别名映射
+tag_map:
+
+# ===================== 网页元信息 =====================
+meta_generator: false   # 关闭网页头部Hexo版本标识，提高安全性
+
+# ===================== 日期时间格式 =====================
+date_format: YYYY-MM-DD   # 文章日期格式
+time_format: HH:mm:ss     # 文章时间格式
+# 文章更新时间取值规则
+updated_option: 'mtime'
+
+# ===================== 全局分页 =====================
+per_page: 12             # 归档、分类、标签列表每页条数
+pagination_dir: page
+
+# ===================== 文件包含与忽略 =====================
+include:
+exclude:
+ignore:
+
+# ===================== 扩展配置：主题与插件 =====================
+# 当前启用的主题文件夹名
+theme: butterfly
+
+# RSS订阅插件配置
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+
+# ===================== 一键部署配置 =====================
+deploy:
+  type: git
+  repo: https://github.com/As-vin/As-vin.github.io.git
+  branch: main

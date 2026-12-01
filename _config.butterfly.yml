@@ -1,0 +1,74 @@
+# Butterfly主题配置
+navbar:
+  logo:
+    text: 言布由己
+  menu:
+    首页: / || fas fa-home
+    归档: /archives/ || fas fa-archive
+    分类: /categories/ || fas fa-folder-open
+    标签: /tags/ || fas fa-tags
+    关于: /about/ || fas fa-user
+  # 导航栏滚动动效
+  fixed: true
+  scroll_hide: false
+
+darkmode: true
+highlight_theme: mac
+code_word_wrap: true
+index_postcard:
+  enable: true
+  # 文章封面图裁剪
+  cover_style: round
+  # 封面图高度
+  cover_height: 200px
+
+photofigviewer: true
+custom_css:
+  - /css/custom.css
+local_search:
+  enable: true
+  preload: true
+post_copyright:
+  enable: true
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">
+# 关闭默认阴影，交给CSS自定义
+card_shadow: false
+# 开启毛玻璃依赖
+backdrop_filter: true
+# 卡片圆角基础值
+card_border_radius: 16px
+# 首页文章间距
+post_item_spacing: 16px
+# 导航栏固定
+nav_fixed: true
+# 关闭卡片默认边框
+card_border: false
+
+# 首页Banner配置（一图流）
+index_img:
+  enable: true
+  # 替换为你的Banner图片地址
+  url: /img/tomcat.jpg
+  # Banner文字
+  title: 言布由己
+  subtitle: 随心而记，随遇而安
+
+# 侧边栏头像配置
+aside:
+  card_author:
+    enable: true
+    # 替换为你的头像地址
+    avatar: /img/ScreenShot.png
+    avatar_rounded: true
+    name: 言布由己
+    desc: 生活不止眼前的苟且，还有诗和远方
+
+# 页脚配置
+footer:
+  copyright: 言布由己 © 2025
+  icp: 
+  custom_text: 愿你遍历山河，觉得人间值得
